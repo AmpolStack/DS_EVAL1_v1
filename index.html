@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de Gestión de Productores de Café">
+    <title>Gestión Cafetera</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    <!-- Chart.js para los gráficos de producción -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="js/app.js" defer></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo" tabindex="0">☕ Gestión Cafetera</div>
+            <nav class="app-nav" aria-label="Navegación principal">
+                <a href="#/" class="nav-link" aria-current="page">Inicio</a>
+                <a href="#/fincas" class="nav-link">Fincas</a>
+                <a href="#/lotes" class="nav-link">Lotes</a>
+                <a href="#/variedades" class="nav-link">Variedades</a>
+                <a href="#/produccion" class="nav-link">Producción</a>
+                <a href="#/fitosanitario" class="nav-link">Fitosanitario</a>
+                <a href="#/usuarios" class="nav-link">Usuarios</a>
+                <a href="#/reportes" class="nav-link">Reportes</a>
+                <a href="#/ayuda" class="nav-link">Ayuda</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="btn btn--icon" aria-label="Cambiar tema claro/oscuro">🌓</button>
+            </div>
+        </header>
+
+        <main id="app-root" class="app-main" aria-live="polite">
+            <!-- El contenido dinámico de la SPA se inyecta aquí -->
+        </main>
+
+        <div id="alerts-container" class="alerts-container" aria-live="assertive"></div>
+    </div>
+</body>
+
+</html>
